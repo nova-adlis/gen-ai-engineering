@@ -5,6 +5,7 @@
 
 Levels: **Level I – AI Engineering Associate** (weeks 1–5, build and implement) and **Level II – AI Engineering Professional** (weeks 6–8, architect, operate, govern). Vendor-neutral throughout (OpenAI, Anthropic, Gemini, Llama, Mistral, DeepSeek; LangGraph, CrewAI, AutoGen; MLflow; MCP).
 
+
 ## Exam domain weights → lesson allocation
 
 | Domain | Weight | Lessons (of 40) |
@@ -20,6 +21,11 @@ Levels: **Level I – AI Engineering Associate** (weeks 1–5, build and impleme
 Domain 6 (AI Application Engineering: OpenAI / Anthropic / Gemini APIs, chatbots, workflow automation) is not a separate block; it is practised inside every lab.
 
 ## Syllabus (Book lesson map)
+
+<p align="center">
+  <img src="assets/cover.png" alt="Logo" width="500">
+</p>
+
 
 ### Week 1 — AI Foundations
 |Week-Day|Chapter| Lesson | |
